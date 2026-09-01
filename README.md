@@ -11,6 +11,7 @@ Estou construindo minha carreira na área de tecnologia com foco em **desenvolvi
 - 🎓 Estudante de Análise e Desenvolvimento de Sistemas — atualmente no 2º período
 - 💻 Foco profissional: **Desenvolvimento Back-end**
 - 🐍 Conhecimentos em **Python**
+- 💻 Conhecimentos em **C**
 - 🗄️ Conhecimentos em **SQL e bancos de dados**
 - 🌐 Desenvolvimento Web com **HTML5, CSS3 e JavaScript**
 - 🔧 Versionamento com **Git e GitHub**
@@ -28,6 +29,7 @@ Estou construindo minha carreira na área de tecnologia com foco em **desenvolvi
 ### Linguagens
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -49,6 +51,7 @@ Estou construindo minha carreira na área de tecnologia com foco em **desenvolvi
 
 - Desenvolvimento Back-end
 - Desenvolvimento Web
+- Programação em C
 - Modelagem de Banco de Dados
 - Estruturação e manipulação de dados
 - Prototipação
@@ -88,6 +91,7 @@ Meu objetivo é aplicar os conhecimentos que venho adquirindo, aprender com prof
 ## 📈 Atualmente estudando
 
 - Desenvolvimento Back-end com Python
+- Programação em C
 - SQL e bancos de dados
 - PostgreSQL e MongoDB
 - Desenvolvimento Web
