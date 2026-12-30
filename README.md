@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou Isaac Cardoso
 
-## 💻 Desenvolvedor Back-end em Formação
+## 💻 Estudante de ADS | Inteligência Artificial e Back-end
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
 
