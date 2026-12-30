@@ -8,7 +8,7 @@ Estou construindo minha carreira na área de tecnologia com foco em **desenvolvi
 
 ## 🚀 Sobre mim
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas — atualmente no 2º período
+- 🎓 Estudante de Análise e Desenvolvimento de Sistemas — atualmente no 3º período
 - 💻 Foco profissional: **Desenvolvimento Back-end**
 - 🐍 Conhecimentos em **Python**
 - 💻 Conhecimentos em **C**
@@ -102,7 +102,7 @@ Meu objetivo é aplicar os conhecimentos que venho adquirindo, aprender com prof
 
 ## 📫 Contato
 
-- 💼 [LinkedIn](https://www.linkedin.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/isaac-cardoso-44b298323)
 - 🐙 [GitHub](https://github.com/isaac-cms)
 
 ---
