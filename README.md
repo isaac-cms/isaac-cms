@@ -2,6 +2,8 @@
 
 ## 💻 Estudante de ADS | Inteligência Artificial e Back-end
 
+🔗 **Meu portfólio:** https://isaac-cms.github.io/
+
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
 
 Estou construindo minha carreira na área de tecnologia com foco em **inteligência artificial e desenvolvimento back-end**, programação e bancos de dados. Atualmente, venho desenvolvendo projetos acadêmicos e pessoais para colocar meus conhecimentos em prática e evoluir continuamente como desenvolvedor.
@@ -113,6 +115,7 @@ Meu objetivo é aplicar os conhecimentos que venho adquirindo, aprender com prof
 
 ## 📫 Contato
 
+- 🌐 [Portfólio](https://isaac-cms.github.io/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/isaac-cardoso-44b298323)
 - 🐙 [GitHub](https://github.com/isaac-cms)
 
