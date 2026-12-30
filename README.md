@@ -71,8 +71,6 @@ Protótipo de agente que atende clientes de uma loja fictícia de instrumentos m
 - Verificação de identidade antes de mostrar dados de um pedido
 - 10 testes automatizados com pytest
 
-Desenvolvido com apoio do Claude Code.
-
 🔗 [Acessar o projeto](https://github.com/isaac-cms/projeto_artefact)
 
 ### 🌐 Projeto Integrador — Front-end
