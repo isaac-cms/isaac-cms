@@ -4,12 +4,12 @@
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
 
-Estou construindo minha carreira na área de tecnologia com foco em **desenvolvimento back-end**, programação e bancos de dados. Atualmente, venho desenvolvendo projetos acadêmicos e pessoais para colocar meus conhecimentos em prática e evoluir continuamente como desenvolvedor.
+Estou construindo minha carreira na área de tecnologia com foco em **inteligência artificial e desenvolvimento back-end**, programação e bancos de dados. Atualmente, venho desenvolvendo projetos acadêmicos e pessoais para colocar meus conhecimentos em prática e evoluir continuamente como desenvolvedor.
 
 ## 🚀 Sobre mim
 
 - 🎓 Estudante de Análise e Desenvolvimento de Sistemas — atualmente no 3º período
-- 💻 Foco profissional: **Desenvolvimento Back-end**
+- 💻 Foco profissional: **Inteligência Artificial e Desenvolvimento Back-end**
 - 🐍 Conhecimentos em **Python**
 - 💻 Conhecimentos em **C**
 - 🗄️ Conhecimentos em **SQL e bancos de dados**
