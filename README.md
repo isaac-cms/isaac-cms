@@ -24,6 +24,19 @@ Estou construindo minha carreira na área de tecnologia com foco em **inteligên
 - 🤖 Interesse e estudos em **Inteligência Artificial Generativa**
 - 🎨 Conhecimentos em **UI/UX Design e Design de Interfaces**
 
+## ⭐ Projeto em destaque
+
+### [Empório da Música — agente de atendimento com IA](https://github.com/isaac-cms/projeto_artefact)
+
+Protótipo de agente que atende clientes de uma loja fictícia de instrumentos musicais. O modelo de linguagem conduz a conversa, enquanto preços, prazos e descontos são calculados em Python.
+
+- **Function calling** com 8 ferramentas: catálogo, pedidos, devoluções, frete, parcelamento e outras
+- **RAG com TF-IDF** para consultar o manual da loja
+- Verificação de identidade antes de mostrar dados de um pedido
+- 10 testes automatizados com pytest
+
+Desenvolvido com apoio do Claude Code.
+
 ## 🛠️ Tecnologias e ferramentas
 
 ### Linguagens
@@ -84,7 +97,7 @@ Projetos acadêmicos envolvendo modelagem de sistemas, entidades, relacionamento
 
 ## 🎯 Objetivo profissional
 
-Atualmente, busco minha **primeira oportunidade de estágio na área de tecnologia**, especialmente em **desenvolvimento back-end ou desenvolvimento de software**.
+Atualmente, busco minha **primeira oportunidade de estágio na área de tecnologia**, especialmente em **inteligência artificial ou desenvolvimento back-end**.
 
 Meu objetivo é aplicar os conhecimentos que venho adquirindo, aprender com profissionais experientes, contribuir para projetos reais e continuar evoluindo tecnicamente.
 
